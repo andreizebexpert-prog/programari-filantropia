@@ -37,16 +37,7 @@
     },
     "2153": {
       "name": "MUSTATA LAURA MIHAELA",
-      "seen": {
-        "2027-01-21": {
-          "label": "Joi, 21 Ianuarie",
-          "slots": [
-            "12:15",
-            "12:45",
-            "13:00"
-          ]
-        }
-      }
+      "seen": {}
     }
   },
   "heartbeat": "2026-12",
