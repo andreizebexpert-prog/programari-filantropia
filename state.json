@@ -37,14 +37,7 @@
     },
     "2153": {
       "name": "MUSTATA LAURA MIHAELA",
-      "seen": {
-        "2026-12-07": {
-          "label": "Luni, 07 Decembrie",
-          "slots": [
-            "08:30"
-          ]
-        }
-      }
+      "seen": {}
     }
   },
   "heartbeat": "2026-12",
