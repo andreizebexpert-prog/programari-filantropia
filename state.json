@@ -37,16 +37,9 @@
     },
     "2153": {
       "name": "MUSTATA LAURA MIHAELA",
-      "seen": {
-        "2027-02-22": {
-          "label": "Luni, 22 Februarie",
-          "slots": [
-            "09:00"
-          ]
-        }
-      }
+      "seen": {}
     }
   },
   "heartbeat": "2027-01",
-  "telegram_offset": 748087125
+  "telegram_offset": 748087126
 }
